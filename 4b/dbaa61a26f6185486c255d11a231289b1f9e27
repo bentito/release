@@ -1,0 +1,19 @@
+ci-operator/step-registry/hypershift/aws/create/hypershift-aws-create-chain.yaml
+  s_e586f3c1156536::t_152f8ef6cc2785 153-157,159-164,166,247-253,306-311,313-322
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "4bdbaa61a26f6185486c255d11a231289b1f9e27",
+  "prompts": {},
+  "sessions": {
+    "s_e586f3c1156536": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26051-d39a-72a1-a7a5-9367508e4365",
+        "model": "unknown"
+      },
+      "human_author": "Brett Tofel <btofel@redhat.com>"
+    }
+  }
+}
